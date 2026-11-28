@@ -26,13 +26,13 @@
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       color: var(--ink);
       background: var(--bg);
-      line-height: 1.42;
+      line-height: 1.46;
       -webkit-font-smoothing: antialiased;
       padding: 28px 16px 48px;
     }
 
     .toolbar {
-      max-width: 800px;
+      max-width: 820px;
       margin: 0 auto 16px;
       display: flex;
       align-items: center;
@@ -91,27 +91,34 @@
     }
 
     .page {
-      max-width: 800px;
+      max-width: 820px;
       margin: 0 auto;
       background: #ffffff;
-      padding: 34px 40px;
+      padding: 36px 44px;
       border-radius: 6px;
       box-shadow: 0 12px 35px rgba(15, 23, 42, 0.08);
     }
 
     header {
       border-bottom: 1.5px solid var(--ink);
-      padding-bottom: 10px;
-      margin-bottom: 14px;
+      padding-bottom: 11px;
+      margin-bottom: 16px;
       text-align: center;
     }
 
     h1 {
-      font-size: 24px;
+      font-size: 25px;
       font-weight: 800;
       letter-spacing: -0.02em;
       text-transform: uppercase;
       margin-bottom: 4px;
+    }
+
+    .tagline {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 6px;
     }
 
     .contact-line {
@@ -120,7 +127,7 @@
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 6px 10px;
+      gap: 5px 9px;
     }
 
     .contact-line a {
@@ -138,7 +145,7 @@
     }
 
     section {
-      margin-bottom: 13px;
+      margin-bottom: 16px;
     }
 
     section:last-child {
@@ -153,11 +160,13 @@
       color: var(--ink);
       border-bottom: 1px solid var(--line);
       padding-bottom: 3px;
-      margin-bottom: 7px;
+      margin-bottom: 9px;
     }
 
     .entry {
-      margin-bottom: 8px;
+      margin-bottom: 12px;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
 
     .entry:last-child {
@@ -173,7 +182,7 @@
     }
 
     .entry-title {
-      font-size: 13px;
+      font-size: 13.5px;
       font-weight: 700;
       color: var(--ink);
     }
@@ -209,14 +218,14 @@
     }
 
     ul {
-      margin-top: 3px;
-      padding-left: 16px;
+      margin-top: 4px;
+      padding-left: 17px;
     }
 
     li {
-      font-size: 11.8px;
+      font-size: 12px;
       color: #1e293b;
-      margin-bottom: 2.5px;
+      margin-bottom: 3.5px;
     }
 
     li strong {
@@ -224,10 +233,18 @@
       color: var(--ink);
     }
 
+    code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.8px;
+      background: #f1f5f9;
+      padding: 1px 4px;
+      border-radius: 3px;
+    }
+
     .skills-grid {
       display: grid;
-      gap: 3px;
-      font-size: 11.8px;
+      gap: 4px;
+      font-size: 12px;
     }
 
     .skill-row strong {
@@ -237,7 +254,7 @@
 
     @page {
       size: A4;
-      margin: 10mm 12mm;
+      margin: 12mm 14mm;
     }
 
     @media print {
@@ -262,7 +279,7 @@
 </head>
 <body>
   <div class="toolbar">
-    <span class="toolbar-note">Print-ready 1-page ATS resume. Click <strong>Save as PDF</strong> and choose <em>Save as PDF</em> as destination.</span>
+    <span class="toolbar-note">ATS-optimized engineering resume. Click <strong>Download / Save as PDF</strong> and choose <em>Save as PDF</em>.</span>
     <div class="toolbar-actions">
       <a href="./index.html" class="btn btn-secondary">← Back to Portfolio</a>
       <button type="button" class="btn btn-primary" onclick="window.print()">Download / Save as PDF</button>
@@ -272,6 +289,7 @@
   <main class="page">
     <header>
       <h1>Yash Awachar</h1>
+      <div class="tagline">Full-Stack &amp; Applied AI Builder • React, TypeScript, Cloudflare Edge, LLMs</div>
       <div class="contact-line">
         <span>Bengaluru, Karnataka, India</span>
         <span class="sep">•</span>
@@ -294,7 +312,7 @@
         </div>
         <div class="entry-sub">Undergraduate Program in Computer Science &amp; Artificial Intelligence</div>
         <ul>
-          <li>Coursework: Web Development (HTML5, CSS3, Responsive UI), Java Programming, Data Structures &amp; Algorithms.</li>
+          <li>Coursework: Web Development (HTML5, CSS3, Flexbox/Grid, Responsive UI), Java Programming, Data Structures &amp; Algorithms.</li>
         </ul>
       </div>
       <div class="entry">
@@ -312,10 +330,11 @@
     <section>
       <h2>Technical Skills</h2>
       <div class="skills-grid">
-        <div class="skill-row"><strong>Frontend:</strong> React 19, TypeScript, JavaScript (ES6+), Tailwind CSS, Framer Motion, HTML5, CSS3, KaTeX</div>
-        <div class="skill-row"><strong>Backend &amp; Edge:</strong> Cloudflare Workers, Cloudflare Pages Functions, Node.js, Express, Firebase Auth, REST APIs</div>
-        <div class="skill-row"><strong>AI &amp; Payments:</strong> LLMs (Gemini 2.5 Flash), Multimodal LLM Pipelines, Structured JSON Extraction, HTML5 Canvas, Razorpay</div>
-        <div class="skill-row"><strong>Languages &amp; Tooling:</strong> TypeScript, JavaScript, Java, Python, Git, GitHub, Vite, Linux / WSL2, Chrome DevTools</div>
+        <div class="skill-row"><strong>Languages:</strong> TypeScript, JavaScript (ES6+), Java, Python, HTML5, CSS3</div>
+        <div class="skill-row"><strong>Frontend &amp; Browser:</strong> React 19, Tailwind CSS v4, Framer Motion, Vite 6, KaTeX, HTML5 Canvas, Web Audio API, Chrome Extensions (Manifest V3 / Side Panel API)</div>
+        <div class="skill-row"><strong>Backend &amp; Edge Cloud:</strong> Cloudflare Workers, Cloudflare Pages &amp; Functions, Cloudflare KV, Node.js, Express, Firebase Auth &amp; Admin SDK, REST APIs, esbuild</div>
+        <div class="skill-row"><strong>AI, LLMs &amp; Payments:</strong> LLMs (Gemini 2.5 Flash, Groq LPU API), Multimodal LLM Pipelines, Structured JSON &amp; Bounding-Box Extraction, Socratic Prompt Engineering, Razorpay (HMAC Verification)</div>
+        <div class="skill-row"><strong>Security &amp; Tooling:</strong> Device Fingerprinting, Credit-Ledger Deduplication, Real-Time Behavioral Telemetry, Git, GitHub, Wrangler CLI, Linux / WSL2, Chrome DevTools</div>
       </div>
     </section>
 
@@ -325,16 +344,45 @@
       <div class="entry">
         <div class="entry-header">
           <div>
-            <span class="entry-title"><a href="https://jee-mock-lab.pages.dev" target="_blank" rel="noopener">JEE MockLab — Full-Stack EdTech CBT SaaS</a></span>
-            <span class="entry-stack"> | React, TypeScript, Cloudflare Workers, Gemini Vision, Razorpay</span>
+            <span class="entry-title"><a href="https://jee-mock-lab.pages.dev" target="_blank" rel="noopener">JEE MockLab — Full-Stack EdTech CBT SaaS &amp; Isolated Admin Hub</a></span>
+            <span class="entry-stack"> | React 19, TypeScript, Cloudflare Workers, Gemini 2.5 Flash, Razorpay</span>
           </div>
           <span class="entry-date">jee-mock-lab.pages.dev</span>
         </div>
         <ul>
-          <li>Built and launched a production NTA JEE Main CBT simulator serving <strong>24+ registered students</strong> with live <strong>Razorpay</strong> checkout, credit-ledger deduplication, and statutory compliance pages.</li>
-          <li>Engineered a multimodal <strong>LLM PDF-to-CBT parser</strong> combining <strong>Gemini Vision bounding-box detection</strong> with a <strong>client-side HTML5 Canvas 2.0x Retina cropper</strong>, offloading diagram extraction from server CPU to the browser.</li>
-          <li>Architected a <strong>Cloudflare Pages + Workers</strong> API proxy and decoupled a standalone admin telemetry portal (<code>jeemocklab-admin</code>) with encrypted Cloudflare secret management.</li>
-          <li>Code-split <strong>57 official exam shifts (2024–2026)</strong> featuring KaTeX math rendering, Section B integer keypads, 5-state NTA question palettes, and Allen-calibrated percentile analytics.</li>
+          <li>Built and launched a production NTA JEE Main CBT simulator serving <strong>24+ registered students</strong> with live <strong>Razorpay</strong> checkout, HMAC payment verification, credit-ledger deduplication, and statutory compliance pages (IT Act &amp; DPDPA 2023).</li>
+          <li>Engineered a multimodal <strong>LLM PDF-to-CBT parser</strong> using <strong>Gemini Vision bounding-box detection</strong> paired with a <strong>client-side HTML5 Canvas 2.0x Retina cropper</strong>, offloading diagram extraction from server CPU to the browser.</li>
+          <li>Architected a <strong>Cloudflare Pages + Workers</strong> API proxy with <strong>Firebase Auth</strong>, device fingerprinting, IndexedDB/localStorage exam state auto-save, and a decoupled standalone admin telemetry console (<code>jeemocklab-admin</code>) with encrypted secret management.</li>
+          <li>Code-split <strong>57 official exam shifts (2024–2026)</strong> featuring KaTeX math rendering, Section B integer keypads, 5-state NTA question palettes, <code>jsPDF</code>/<code>pdf-lib</code> utilities, and percentile analytics.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div>
+            <span class="entry-title">SST Assist — Socratic AI Chrome Extension &amp; Edge Backend</span>
+            <span class="entry-stack"> | Chrome Manifest V3, JavaScript, Groq LPU LLM API, Cloudflare Workers, Razorpay</span>
+          </div>
+          <span class="entry-date">sst-assist-backend.workers.dev</span>
+        </div>
+        <ul>
+          <li>Engineered a <strong>Chrome Extension (Manifest V3)</strong> using <code>sidePanel</code>, background <code>service_worker</code>, and read-only DOM <code>content_scripts</code> to extract coding problem context without DOM mutation or auto-solving.</li>
+          <li>Integrated the <strong>Groq LPU LLM API</strong> to deliver multi-stage Socratic tutoring (Intuition, Algorithmic Blueprint, Bug Check, Edge Cases, Time/Space Complexity, and Interactive Chat).</li>
+          <li>Deployed a serverless <strong>Cloudflare Workers</strong> backend handling <strong>28,800+ edge requests</strong> alongside Razorpay checkout integration.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div>
+            <span class="entry-title"><a href="https://otakuhub.pages.dev" target="_blank" rel="noopener">OtakuHub — Anime Discovery &amp; Catalog Platform</a></span>
+            <span class="entry-stack"> | React 19, TypeScript, Vite 6, Tailwind CSS v4, Firebase, Cloudflare Pages</span>
+          </div>
+          <span class="entry-date">otakuhub.pages.dev</span>
+        </div>
+        <ul>
+          <li>Built a responsive discovery platform indexing <strong>30,000+ titles</strong> via the Jikan (MyAnimeList) REST API v4 with dynamic search, airing schedules, and persistent watchlists.</li>
+          <li>Implemented a serialized REST API client enforcing strict rate-limiting (&lt;3 req/s), multi-tier in-memory and <code>sessionStorage</code> caching, request deduplication, exponential backoff on HTTP 429, and <strong>Web Audio API</strong> haptic sound synthesis.</li>
         </ul>
       </div>
 
@@ -347,21 +395,8 @@
           <span class="entry-date">yashawachar.pages.dev</span>
         </div>
         <ul>
-          <li>Designed and deployed custom web systems for local SMBs across coaching, specialty cafe, and agricultural equipment verticals.</li>
-          <li>Delivered sub-100ms edge-hosted page loads with streamlined product catalogs and 1-tap WhatsApp lead-conversion funnels.</li>
-        </ul>
-      </div>
-
-      <div class="entry">
-        <div class="entry-header">
-          <div>
-            <span class="entry-title"><a href="https://otakuhub.pages.dev" target="_blank" rel="noopener">Otaku Hub — Discovery Web Application</a></span>
-            <span class="entry-stack"> | JavaScript, Tailwind CSS, Jikan REST API, Cloudflare Pages</span>
-          </div>
-          <span class="entry-date">otakuhub.pages.dev</span>
-        </div>
-        <ul>
-          <li>Built a responsive discovery interface indexing <strong>30,000+ anime and manga titles</strong> with dynamic search, ranking filters, and card layouts.</li>
+          <li>Designed and shipped bespoke high-conversion web applications for local SMBs across coaching, specialty cafe, and agricultural equipment verticals.</li>
+          <li>Delivered sub-100ms LCP static edge delivery on Cloudflare Pages with streamlined catalogs and 1-tap WhatsApp lead-conversion funnels.</li>
         </ul>
       </div>
     </section>
@@ -369,7 +404,7 @@
     <section>
       <h2>Builder Highlights</h2>
       <ul>
-        <li><strong>End-to-End Solo Execution:</strong> Independently designed, built, and shipped multiple live production apps on Cloudflare edge infrastructure, including payment gateway integration and real user onboarding.</li>
+        <li><strong>End-to-End Solo Execution:</strong> Independently architected, deployed, and monetized multiple live production applications on Cloudflare edge infrastructure—spanning Chrome Extensions, multimodal LLM pipelines, payment gateways, and real user onboarding.</li>
       </ul>
     </section>
   </main>
