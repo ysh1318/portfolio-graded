@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yash Awachar — AI &amp; Full-Stack Engineer Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #cbd5e1;
+      --bg: #f1f5f9;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.44;
+      -webkit-font-smoothing: antialiased;
+      padding: 28px 16px 48px;
+    }
+
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 10px 16px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+    }
+
+    .toolbar-note {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .btn {
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      border: 1px solid transparent;
+      background: #0f172a;
+      color: #ffffff;
+    }
+
+    .page {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 34px 42px;
+      border-radius: 6px;
+      box-shadow: 0 12px 35px rgba(15, 23, 42, 0.08);
+    }
+
+    header {
+      border-bottom: 1.5px solid var(--ink);
+      padding-bottom: 10px;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+      margin-bottom: 3px;
+    }
+
+    .tagline {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 5px;
+    }
+
+    .contact-line {
+      font-size: 11.5px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 5px 9px;
+    }
+
+    .contact-line a {
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .sep {
+      color: #94a3b8;
+    }
+
+    section {
+      margin-bottom: 15px;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 3px;
+      margin-bottom: 8px;
+    }
+
+    .entry {
+      margin-bottom: 12px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .entry-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .entry-title a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .entry-stack {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .entry-date {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .entry-sub {
+      font-size: 12px;
+      color: var(--muted);
+      font-style: italic;
+      margin-top: 1px;
+    }
+
+    ul {
+      margin-top: 4px;
+      padding-left: 17px;
+    }
+
+    li {
+      font-size: 11.9px;
+      color: #1e293b;
+      margin-bottom: 3.5px;
+    }
+
+    li strong {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.6px;
+      background: #f1f5f9;
+      padding: 1px 4px;
+      border-radius: 3px;
+    }
+
+    .skills-grid {
+      display: grid;
+      gap: 4px;
+      font-size: 11.9px;
+    }
+
+    .skill-row strong {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    @page {
+      size: A4;
+      margin: 12mm 14mm;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .toolbar {
+        display: none !important;
+      }
+      .page {
+        box-shadow: none;
+        padding: 0;
+        border-radius: 0;
+        max-width: 100%;
+      }
+      a {
+        color: var(--ink) !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span class="toolbar-note">AI &amp; Full-Stack Engineering Resume (Tailored for AI Engineer Internships).</span>
+    <button type="button" class="btn" onclick="window.print()">Download / Save as PDF</button>
+  </div>
+
+  <main class="page">
+    <header>
+      <h1>Yash Awachar</h1>
+      <div class="tagline">AI &amp; Full-Stack Systems Builder • LLM Pipelines, TypeScript, React, Edge Cloud</div>
+      <div class="contact-line">
+        <span>Bengaluru, Karnataka, India</span>
+        <span class="sep">•</span>
+        <a href="tel:+919890215963">+91 9890215963</a>
+        <span class="sep">•</span>
+        <a href="mailto:yashawachar101@gmail.com">yashawachar101@gmail.com</a>
+        <span class="sep">•</span>
+        <a href="https://portfolio-graded.pages.dev" target="_blank" rel="noopener">portfolio-graded.pages.dev</a>
+        <span class="sep">•</span>
+        <a href="https://github.com/ysh1318" target="_blank" rel="noopener">github.com/ysh1318</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Scaler School of Technology</span>
+          <span class="entry-date">2026 – 2030</span>
+        </div>
+        <div class="entry-sub">Undergraduate Program in Computer Science &amp; Artificial Intelligence</div>
+        <ul>
+          <li>Coursework: Java Programming, Data Structures &amp; Algorithms, Web Development (HTML5, CSS3, Responsive UI).</li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Indian Institute of Technology Madras (IIT Madras)</span>
+          <span class="entry-date">2026 – 2030</span>
+        </div>
+        <div class="entry-sub">Bachelor of Science (BS) in Data Science &amp; Applications</div>
+        <ul>
+          <li>Coursework: Computational Thinking, Python Programming, Mathematics, and Statistics.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-row"><strong>AI &amp; LLM Engineering:</strong> Gemini API (<code>@google/genai</code>), Structured JSON Outputs (<code>responseSchema</code>), Multi-Model Routing &amp; Failover, Prompt Engineering, 2D Spatial Bounding-Box Extraction, Deterministic Output Guardrails</div>
+        <div class="skill-row"><strong>Languages:</strong> TypeScript, JavaScript (ES6+), Java, Python, HTML5, CSS3</div>
+        <div class="skill-row"><strong>Frontend &amp; Browser:</strong> React 19, Tailwind CSS v4, Framer Motion, Vite 6, KaTeX, PDF.js, HTML5 Canvas, Web Audio API</div>
+        <div class="skill-row"><strong>Backend, Edge &amp; Infra:</strong> Node.js, Express, Cloudflare Workers, Cloudflare Pages &amp; Functions, Cloudflare KV, Firebase Auth &amp; Admin SDK, REST APIs, <code>pdf-lib</code>, <code>esbuild</code></div>
+        <div class="skill-row"><strong>Observability &amp; Payments:</strong> Real-Time Behavioral Telemetry, Credit-Ledger Deduplication, Device Fingerprinting, Razorpay (HMAC Verification), Git, GitHub, Wrangler CLI, Linux / WSL2</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Production AI &amp; Software Engineering Projects</h2>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div>
+            <span class="entry-title"><a href="https://jee-mock-lab.pages.dev" target="_blank" rel="noopener">JEE MockLab — Multimodal LLM PDF-to-CBT Engine &amp; EdTech SaaS</a></span>
+            <span class="entry-stack"> | React 19, TypeScript, Node.js/Express, Gemini API, Cloudflare Workers, Razorpay</span>
+          </div>
+          <span class="entry-date">jee-mock-lab.pages.dev</span>
+        </div>
+        <ul>
+          <li><strong>Two-Layer LLM Extraction &amp; Parallel Segmentation:</strong> Built a logical page-mapping pass using Gemini with strict JSON <code>responseSchema</code> (<code>temperature: 0.1</code>) to locate Physics/Chemistry/Math boundaries, followed by 6-track parallel PDF segmentation via <code>pdf-lib</code> and single-upload PDF caching (<code>/api/upload-pdf-cache</code>).</li>
+          <li><strong>Model Routing, Circular Key Pool &amp; Reliability (<code>generateContentWithRetry</code>):</strong> Implemented a cascading model-routing loop across Gemini Flash and Flash-Lite variants paired with a circular API key pool—enforcing 180s timeout races, immediate key rotation on 429/403 errors, and immediate model failover on 503 overload responses.</li>
+          <li><strong>Deterministic Output Guardrails (<code>normalizeQuestions</code>):</strong> Built post-processing validators to enforce 4-option Section A MCQs vs. regex-extracted Section B numericals, normalize subjects, and sanitize malformed LaTeX/SI units (<code>sanitizeKatexString</code>).</li>
+          <li><strong>Cost &amp; Latency Optimization (<code>diagramCropper.ts</code>):</strong> Extracted normalized 2D bounding boxes (<code>[ymin, xmin, ymax, xmax]</code>) via LLM and offloaded cropping to a client-side <code>PDF.js</code> + HTML5 Canvas 2.0x Retina cropper with page-canvas caching (~30–50ms/diagram, 0% server CPU).</li>
+          <li><strong>Production Traction, Payments &amp; Observability:</strong> Serving <strong>24+ registered students</strong> with live <strong>Razorpay</strong> checkout (HMAC verification &amp; credit-ledger deduplication), 57 code-split official exam shifts, device fingerprinting, and a decoupled Cloudflare Workers admin telemetry console (<code>jeemocklab-admin</code>).</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div>
+            <span class="entry-title"><a href="https://otakuhub.pages.dev" target="_blank" rel="noopener">OtakuHub — High-Performance Discovery &amp; Catalog Platform</a></span>
+            <span class="entry-stack"> | React 19, TypeScript, Vite 6, Tailwind CSS v4, Firebase, Cloudflare Pages</span>
+          </div>
+          <span class="entry-date">otakuhub.pages.dev</span>
+        </div>
+        <ul>
+          <li>Built a responsive discovery platform indexing <strong>30,000+ titles</strong> via the Jikan REST API v4 with dynamic search, airing schedules, and persistent watchlists.</li>
+          <li>Implemented a serialized REST API client enforcing strict rate-limiting (&lt;3 req/s), multi-tier in-memory and <code>sessionStorage</code> caching, request deduplication, exponential backoff on HTTP 429, and Web Audio API haptic sound synthesis.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div>
+            <span class="entry-title"><a href="https://yashawachar.pages.dev" target="_blank" rel="noopener">Commercial Client Systems Showcase</a></span>
+            <span class="entry-stack"> | HTML5, Tailwind CSS, Cloudflare Pages, WhatsApp API</span>
+          </div>
+          <span class="entry-date">yashawachar.pages.dev</span>
+        </div>
+        <ul>
+          <li>Designed and shipped bespoke high-conversion web applications for local SMBs across coaching, specialty cafe, and agricultural equipment verticals with sub-100ms LCP static edge delivery and 1-tap WhatsApp lead funnels.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Builder Highlights</h2>
+      <ul>
+        <li><strong>End-to-End Production Ownership:</strong> Independently architected, deployed, and monetized live SaaS and consumer web apps—taking LLM features from prompt/schema design through retries, edge deployment, telemetry, and real paying users.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
