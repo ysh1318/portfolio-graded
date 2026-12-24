@@ -438,14 +438,22 @@
       <div class="entry">
         <div class="entry-header">
           <div>
-            <span class="entry-title">FieldNote AI — Hinglish Voice-to-Structured-Report Assistant</span>
-            <span class="entry-stack"> | FastAPI, Groq Whisper, Llama 3.3 / Gemini Flash, React, Tailwind, SQLite</span>
+            <span class="entry-title">FieldNote AI — Hinglish Voice-to-Structured-Report &amp; Client Memory Platform</span>
+            <span class="entry-stack"> | React, Cloudflare Workers, D1, Auth, Groq Whisper &amp; Llama 3.3</span>
           </div>
-          <span class="entry-date">AI Hackathon (Dec 2026)</span>
+          <span class="entry-date">E-Cell SST × PedalStart (Dec 2026)</span>
+        </div>
+        <div class="metrics-bar">
+          <span><strong>Audio:</strong> 15s–8min Hinglish</span>
+          <span><strong>Benchmark:</strong> 12 real clips (noisy/multi-speaker)</span>
+          <span><strong>Avg Latency:</strong> ~6.3s</span>
+          <span><strong>Architecture:</strong> Business &rarr; Contacts &rarr; Visits</span>
+          <span><strong>Role:</strong> Backend &amp; AI Pipeline</span>
         </div>
         <ul>
-          <li><strong>Voice-to-Structured-Record Pipeline:</strong> Built a zero-paid-API workflow taking mixed Hindi + English (Hinglish) voice notes via browser <code>MediaRecorder</code> / Web Speech API (targeted at pharma reps, clinic/field teams, and surveyors) and outputting a clean transcript plus schema-validated JSON record (entity, summary, items, promises, risks, next action, due date, sentiment).</li>
-          <li><strong>Anti-Hallucination Missing-Info Flags:</strong> Explicitly flags omitted or ambiguous fields (e.g., <em>"payment amount not mentioned"</em>, <em>"exact date unclear"</em>) instead of letting the LLM fabricate values, paired with a mini CRM table and 1-click Hinglish/English WhatsApp follow-up drafts.</li>
+          <li><strong>Signal Over Small Talk &amp; Two-Speaker Attribution:</strong> Built the backend/AI pipeline (with Satvik Kuchhal on frontend) turning messy 15s–8min Hinglish voice notes and shop/call conversations into structured visit reports—separating casual chatter from real commitments, orders, risks, and due dates, with rep-vs-client speaker attribution.</li>
+          <li><strong>Persistent Client Memory Across Visits:</strong> Modeled a full <code>Business → Contacts → Visits</code> timeline on <strong>Cloudflare D1</strong> so follow-up visits automatically carry prior commitments and context—paired with two portals (Field Agent + Manager) and 1-click Hinglish/English WhatsApp follow-ups.</li>
+          <li><strong>Real-Audio Benchmarking &amp; Safety Flags:</strong> Benchmarked live on <strong>12 real Hinglish recordings</strong> (noisy outdoor audio, self-corrections, multi-speaker talks) at <strong>~6.3s avg latency</strong>, catching missing amounts, subtle Hinglish word flips, and fuzzy shop names instead of silently hallucinating values.</li>
         </ul>
       </div>
 

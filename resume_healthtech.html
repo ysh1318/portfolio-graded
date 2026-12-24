@@ -331,14 +331,14 @@
       <div class="entry">
         <div class="entry-header">
           <div>
-            <span class="entry-title">FieldNote AI — Hinglish Voice-to-Structured-Report Assistant</span>
-            <span class="entry-stack"> | FastAPI, Groq Whisper, Llama 3.3 / Gemini Flash, React, SQLite</span>
+            <span class="entry-title">FieldNote AI — Hinglish Voice-to-Structured-Report &amp; Client Memory Platform</span>
+            <span class="entry-stack"> | React, Cloudflare Workers, D1, Auth, Groq Whisper &amp; Llama 3.3</span>
           </div>
-          <span class="entry-date">AI Hackathon (Dec 2026)</span>
+          <span class="entry-date">E-Cell SST × PedalStart (Dec 2026)</span>
         </div>
         <ul>
-          <li><strong>Multilingual Voice-to-Record Pipeline:</strong> Built an intake workflow converting short mixed Hindi + English (Hinglish) voice notes (for pharma reps, clinic/field teams, and surveyors) into clean transcripts and schema-validated JSON records (entity, summary, items, risks, next action, due date).</li>
-          <li><strong>Anti-Hallucination Confidence Flags:</strong> Surfaced explicit missing-info warnings (e.g., <em>"exact date unclear"</em>, <em>"amount not mentioned"</em>) rather than silently fabricating fields, with one-click Hinglish/English WhatsApp follow-up drafts and zero-paid-API fallback caching.</li>
+          <li><strong>Multilingual Voice-to-Memory Pipeline (Backend &amp; AI Lead):</strong> Turns 15s–8min messy Hinglish voice notes and multi-speaker conversations into structured reports with <em>rep-vs-client speaker attribution</em> and a persistent <code>Business → Contacts → Visits</code> memory timeline on <strong>Cloudflare D1</strong> (with Satvik Kuchhal on frontend).</li>
+          <li><strong>Real-Audio Benchmarking (~6.3s Latency) &amp; Missing-Info Flags:</strong> Tested on <strong>12 real Hinglish recordings</strong> (noisy outdoor audio, self-corrections, multi-speaker talks)—catching missing amounts, subtle word flips, and fuzzy names instead of silently hallucinating fields, plus 1-click Hinglish/English WhatsApp follow-ups.</li>
         </ul>
       </div>
 
