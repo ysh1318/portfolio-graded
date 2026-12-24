@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yash Awachar — AI Engineer / Full-Stack Developer Resume (Medvidhi)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #0f172a;
+      --muted: #475569;
+      --subtle: #64748b;
+      --line: #cbd5e1;
+      --soft: #f8fafc;
+      --bg: #f1f5f9;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      padding: 28px 16px 56px;
+    }
+
+    .toolbar {
+      max-width: 860px;
+      margin: 0 auto 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 10px 16px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+    }
+
+    .toolbar-note {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .toolbar-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .btn {
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background: #0f172a;
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: #334155;
+      border-color: #cbd5e1;
+    }
+
+    .page {
+      max-width: 860px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 40px 48px;
+      border-radius: 6px;
+      box-shadow: 0 12px 35px rgba(15, 23, 42, 0.08);
+    }
+
+    header {
+      border-bottom: 1.5px solid var(--ink);
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 27px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .tagline {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 7px;
+    }
+
+    .contact-line {
+      font-size: 11.8px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 4px 10px;
+    }
+
+    .contact-line a {
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .sep {
+      color: #94a3b8;
+    }
+
+    section {
+      margin-bottom: 20px;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 4px;
+      margin-bottom: 10px;
+    }
+
+    p.lead {
+      font-size: 12.5px;
+      color: #1e293b;
+      line-height: 1.56;
+    }
+
+    .map-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .map-card {
+      background: var(--soft);
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 11.5px;
+      line-height: 1.45;
+    }
+
+    .map-card strong {
+      display: block;
+      font-size: 11.5px;
+      color: var(--ink);
+      margin-bottom: 3px;
+    }
+
+    .map-card span {
+      color: var(--muted);
+    }
+
+    .entry {
+      margin-bottom: 16px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .entry-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .entry-title a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .entry-stack {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .entry-date {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .entry-sub {
+      font-size: 12px;
+      color: var(--muted);
+      font-style: italic;
+      margin-top: 2px;
+    }
+
+    .metrics-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 10px;
+      margin-top: 6px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      color: #0f172a;
+      background: var(--soft);
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 6px 10px;
+    }
+
+    .metrics-bar span strong {
+      font-weight: 700;
+    }
+
+    ul {
+      margin-top: 6px;
+      padding-left: 18px;
+    }
+
+    li {
+      font-size: 12.1px;
+      color: #1e293b;
+      margin-bottom: 4.5px;
+      line-height: 1.5;
+    }
+
+    li strong {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.6px;
+      background: #f1f5f9;
+      padding: 1px 4px;
+      border-radius: 3px;
+    }
+
+    .skills-grid {
+      display: grid;
+      gap: 5px;
+      font-size: 12.1px;
+    }
+
+    .skill-row strong {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .edu-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .edu-box {
+      border: 1px solid #e2e8f0;
+      background: var(--soft);
+      border-radius: 8px;
+      padding: 10px 14px;
+    }
+
+    .edu-box .entry-title {
+      font-size: 13px;
+    }
+
+    .edu-box ul {
+      margin-top: 4px;
+      padding-left: 16px;
+    }
+
+    .edu-box li {
+      font-size: 11.4px;
+      margin-bottom: 2px;
+    }
+
+    @media (max-width: 720px) {
+      .page { padding: 24px 20px; }
+      .map-grid, .edu-grid { grid-template-columns: 1fr; }
+    }
+
+    @page {
+      size: A4;
+      margin: 12mm 14mm;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .toolbar {
+        display: none !important;
+      }
+      .page {
+        box-shadow: none;
+        padding: 0;
+        border-radius: 0;
+        max-width: 100%;
+      }
+      a {
+        color: var(--ink) !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span class="toolbar-note">Tailored for <strong>Medvidhi (AI Engineer / Full-Stack Developer)</strong> — grounded strictly in shipped code &amp; measured evals.</span>
+    <div class="toolbar-actions">
+      <a href="./resume_healthtech.html" class="btn btn-secondary">1-Page HealthTech</a>
+      <button type="button" class="btn btn-primary" onclick="window.print()">Download / Save as PDF</button>
+    </div>
+  </div>
+
+  <main class="page">
+    <header>
+      <h1>Yash Awachar</h1>
+      <div class="tagline">AI Engineer &amp; Full-Stack Builder &bull; Triage/Handover Agents, Multimodal Extraction, Edge Systems</div>
+      <div class="contact-line">
+        <span>Bengaluru, Karnataka, India</span>
+        <span class="sep">&bull;</span>
+        <a href="tel:+919890215963">+91 9890215963</a>
+        <span class="sep">&bull;</span>
+        <a href="mailto:yashawachar101@gmail.com">yashawachar101@gmail.com</a>
+        <span class="sep">&bull;</span>
+        <a href="https://yash1318.pages.dev" target="_blank" rel="noopener">yash1318.pages.dev</a>
+        <span class="sep">&bull;</span>
+        <a href="https://github.com/ysh1318" target="_blank" rel="noopener">github.com/ysh1318</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Why I Fit Medvidhi</h2>
+      <p class="lead">
+        Medvidhi's core product—<strong>continuous AI health memory, complete medical handover, and right-doctor navigation</strong>—solves the exact class of engineering problems I already build and measure in production: turning messy, ambiguous real-world inputs (Hinglish voice notes, dense PDFs, multi-turn chats) into <strong>schema-validated, auditable records with safe human escalation</strong>.
+      </p>
+      <div class="map-grid">
+        <div class="map-card">
+          <strong>AI Health Memory</strong>
+          <span>Local-first PDF &amp; Hinglish voice extraction into structured JSON with missing-field confidence flags (no silent hallucinations).</span>
+        </div>
+        <div class="map-card">
+          <strong>Complete Handover</strong>
+          <span>Plain-language advisor cockpit quoting verbatim evidence, uncertainty flags, and 1-click handover to a human owner.</span>
+        </div>
+        <div class="map-card">
+          <strong>Right Routing &amp; Safety</strong>
+          <span>Intent triage with deterministic guards, prompt-injection scanning, idempotent writes, and safe abstention on timeouts.</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Production Systems &amp; Measured Evaluations</h2>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div>
+            <span class="entry-title"><a href="https://pitlane-ai-29t.pages.dev" target="_blank" rel="noopener">PitLane AI — Triage, Routing, Escalation &amp; Handover Agent</a></span>
+            <span class="entry-stack"> | Python, FastAPI, Gemini API, React, TypeScript, Cloudflare Workers, Docker</span>
+          </div>
+          <span class="entry-date">Trackaroo AI Intern Round 2</span>
+        </div>
+        <div class="metrics-bar">
+          <span><strong>Intent F1:</strong> 1.000 (all 9 intents)</span>
+          <span><strong>Escalation R/P:</strong> 1.000 / 1.000</span>
+          <span><strong>Booking Acc:</strong> 0.983</span>
+          <span><strong>Field Acc:</strong> 0.958</span>
+          <span><strong>Injection Det:</strong> 1.000</span>
+          <span><strong>Forbidden/Dup/Schema Err:</strong> 0/0/0</span>
+          <span><strong>LLM Calls/Thread:</strong> 1.000</span>
+          <span><strong>Tests:</strong> 23/23 pytest</span>
+        </div>
+        <ul>
+          <li><strong>Problem &amp; Design Trade-off:</strong> Instead of burning 3+ fragile tool-calling LLM turns per thread, separated <em>deterministic plumbing</em> (<code>agent/guards.py</code>, <code>agent/tools_client.py</code>) from <em>single-pass structured reasoning</em> (<code>gemini-3.5-flash-lite</code>, <code>avg 3,006.3 tokens/thread</code>).</li>
+          <li><strong>Deterministic Guardrails for Real Indian Inputs:</strong> Normalizes Indian phone numbers and vehicle plates, anchors a 14-day calendar lookup table to <code>thread.now</code> so Hindi/Hinglish relative dates (<code>aaj</code>, <code>kal</code>, <code>parso</code>, weekdays, closed Sundays) resolve deterministically, and scans every customer message for prompt injection before inference.</li>
+          <li><strong>Fail-Safe Abstention &amp; Idempotent Writes:</strong> Enforces a process-wide concurrency/rate-limit gate (<code>_Gate</code>) and <code>75s</code> request deadline. When the LLM fails or context is ambiguous, the agent abstains safely (<code>needs_human: true</code>, no slot consumed) while still creating one valid ticket via <code>Idempotency-Key: &lt;thread_id&gt;</code> and exponential backoff against ~15% injected <code>503</code>s.</li>
+          <li><strong>Human-in-the-Loop Handover Cockpit (<code>/app</code>):</strong> Built a React/TypeScript/Tailwind/Framer Motion cockpit translating raw triage JSON into plain advisor actions (<em>What to do next</em>, highlighted verbatim customer evidence, 1-click handover, and live thread testing), proxied through Cloudflare Workers.</li>
+          <li><strong>Honesty Note on Evals:</strong> Measured on 60 labelled dev threads under 1–3s mock-tool latency and ~15% <code>503</code> fault injection (p50 <code>8.8s</code>, p95 <code>19.2s</code>), plus qualitative review on all 40 unlabelled threads (<code>D061</code>–<code>D100</code>). Also supports <code>groq</code>, <code>openrouter</code>, and <code>ollama</code> providers.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div>
+            <span class="entry-title"><a href="https://ntamocklab.online" target="_blank" rel="noopener">NTAMockLab — Hybrid PDF-to-Structured-Data Engine &amp; Production SaaS</a></span>
+            <span class="entry-stack"> | React 19, TypeScript, Express, Gemini API, PDF.js, Firebase, Cloudflare Workers, Razorpay</span>
+          </div>
+          <span class="entry-date">ntamocklab.online</span>
+        </div>
+        <ul>
+          <li><strong>Local-First Hybrid Extraction Pipeline:</strong> Replaced costly multi-MB server PDF uploads with an in-browser <code>PDF.js</code> manifest extractor (<code>clientManifestExtractor.ts</code>) handling repeating-watermark filtering, multi-figure diagram union/cropping on HTML5 Canvas, and pre-flight failure flagging—dispatching <em>only uncertain pages</em> to targeted single-page Vision recovery (<code>/api/parse-flagged-pages</code>).</li>
+          <li><strong>LLM Reliability &amp; Deterministic Post-Processing:</strong> Built cascading model failover (<code>generateContentWithRetry</code>) with circular API key rotation on <code>429/403</code> and model failover on <code>503</code>, paired with strict validators (<code>normalizeQuestions</code>, LaTeX/KaTeX sanitization, automatic <code>\begin{...}</code> wrapping, and option-prefix repair).</li>
+          <li><strong>Privacy-First BYOK Mode &amp; Transactional Ledger:</strong> Shipped <strong>Max Accuracy (BYOK) Mode</strong> enforcing user-owned Gemini keys stored strictly in browser <code>localStorage</code> (zero server key storage or fallback), with <code>0.5</code>-credit atomic Firestore deductions and automatic refund on parse failure.</li>
+          <li><strong>Production Ownership &amp; Compliance:</strong> Live monetized SaaS serving <strong>24+ registered students</strong> with HMAC-verified <strong>Razorpay</strong> checkout, device fingerprinting, <strong>60 code-split official shifts (2024–2026)</strong>, an authentic <strong>TCS iON Mode</strong> simulator, GEO/SEO schema (<code>llms.txt</code>, JSON-LD), and IT Act / DPDPA 2023 compliance pages.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div>
+            <span class="entry-title">FieldNote AI — Hinglish Voice-to-Structured-Report Assistant</span>
+            <span class="entry-stack"> | FastAPI, Groq Whisper, Llama 3.3 / Gemini Flash, React, Tailwind, SQLite</span>
+          </div>
+          <span class="entry-date">AI Hackathon (Dec 2026)</span>
+        </div>
+        <ul>
+          <li><strong>Voice-to-Structured-Record Pipeline:</strong> Built a zero-paid-API workflow taking mixed Hindi + English (Hinglish) voice notes via browser <code>MediaRecorder</code> / Web Speech API (targeted at pharma reps, clinic/field teams, and surveyors) and outputting a clean transcript plus schema-validated JSON record (entity, summary, items, promises, risks, next action, due date, sentiment).</li>
+          <li><strong>Anti-Hallucination Missing-Info Flags:</strong> Explicitly flags omitted or ambiguous fields (e.g., <em>"payment amount not mentioned"</em>, <em>"exact date unclear"</em>) instead of letting the LLM fabricate values, paired with a mini CRM table and 1-click Hinglish/English WhatsApp follow-up drafts.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div>
+            <span class="entry-title">SST Assist — Socratic AI Chrome Extension &amp; Edge Backend</span>
+            <span class="entry-stack"> | Chrome Manifest V3, JavaScript, Groq LPU API, Cloudflare Workers, Razorpay</span>
+          </div>
+          <span class="entry-date">28,800+ Edge Requests</span>
+        </div>
+        <ul>
+          <li>Engineered a read-only Manifest V3 extension (<code>sidePanel</code>, <code>service_worker</code>, DOM <code>content_scripts</code>) that extracts problem context without mutating host pages, backed by a serverless Cloudflare Workers proxy handling <strong>28,800+ edge requests</strong> and multi-stage Socratic tutoring prompts.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div>
+            <span class="entry-title"><a href="https://otakuhub.pages.dev" target="_blank" rel="noopener">OtakuHub</a> &amp; <a href="https://yashawachar.pages.dev" target="_blank" rel="noopener">Commercial Client Systems</a></span>
+            <span class="entry-stack"> | React 19, TypeScript, Vite 6, Tailwind CSS v4, Firebase, Cloudflare Pages</span>
+          </div>
+          <span class="entry-date">Live Production Sites</span>
+        </div>
+        <ul>
+          <li><strong>OtakuHub:</strong> Discovery platform indexing <strong>30,000+ titles</strong> with a serialized REST API client enforcing <code>&lt;3 req/s</code> rate limits, multi-tier in-memory + <code>sessionStorage</code> caching, request deduplication, and HTTP <code>429</code> exponential backoff.</li>
+          <li><strong>Client Systems:</strong> Shipped mobile-first, low-bandwidth web apps for local SMBs with sub-100ms static edge LCP and 1-tap WhatsApp lead funnels—designed specifically for mid-range Indian Android devices.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Stack</h2>
+      <div class="skills-grid">
+        <div class="skill-row"><strong>AI Engineering &amp; Reliability:</strong> Gemini API (<code>@google/genai</code>), Groq (<code>whisper-large-v3-turbo</code>, <code>llama-3.3-70b</code>), OpenRouter/Ollama, Structured JSON (<code>responseSchema</code>), Eval Harnesses, Fault-Injection Testing, Prompt-Injection Guards, Safe Abstention / Escalation, 2D Bounding-Box Extraction</div>
+        <div class="skill-row"><strong>Backend, Data &amp; Infrastructure:</strong> Python, FastAPI, Node.js, Express, SQLite, Firebase Auth / Firestore / Admin SDK, Cloudflare Workers, Pages &amp; KV, Idempotent REST APIs, Exponential Backoff, Transactional Ledgers, Docker, <code>pytest</code></div>
+        <div class="skill-row"><strong>Frontend &amp; Client-Side Systems:</strong> React 19, TypeScript, JavaScript (ES6+), Tailwind CSS v4, Framer Motion, Vite 6, <code>PDF.js</code>, HTML5 Canvas, <code>MediaRecorder</code>, Web Speech API, KaTeX, Chrome Extensions (MV3)</div>
+        <div class="skill-row"><strong>Security, Privacy &amp; Tooling:</strong> BYOK Client-Side Key Isolation, HMAC Verification (Razorpay), Device Fingerprinting, DPDPA 2023 Compliance Flows, Git, GitHub, Wrangler CLI, Linux / WSL2, Chrome DevTools</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="edu-grid">
+        <div class="edu-box">
+          <div class="entry-header">
+            <span class="entry-title">Scaler School of Technology</span>
+            <span class="entry-date">2026 – 2030</span>
+          </div>
+          <div class="entry-sub">UG Program in Computer Science &amp; AI</div>
+          <ul>
+            <li>Java, Data Structures &amp; Algorithms, Responsive Web Dev.</li>
+          </ul>
+        </div>
+        <div class="edu-box">
+          <div class="entry-header">
+            <span class="entry-title">IIT Madras</span>
+            <span class="entry-date">2026 – 2030</span>
+          </div>
+          <div class="entry-sub">BS in Data Science &amp; Applications</div>
+          <ul>
+            <li>Computational Thinking, Python, Math &amp; Statistics.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>How I Work</h2>
+      <ul>
+        <li><strong>Ground truth over vibes:</strong> I maintain real dev evaluation suites (<code>results.json</code>, <code>score.py</code>, fault-injected mocks) and call out limitations honestly—never inflating metrics on small dev sets.</li>
+        <li><strong>Solo end-to-end ownership:</strong> From problem scoping and prompt/schema design through deterministic guards, retries, edge deployment, billing, privacy flows, and UI polish.</li>
+        <li><strong>Personal background:</strong> Self-taught builder from rural Maharashtra (98%ile JEE Main Physics, 94%ile overall), building practical software for real Indian users and noisy real-world data.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
