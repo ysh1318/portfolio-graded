@@ -291,7 +291,7 @@
     <section>
       <h2>Technical Skills</h2>
       <div class="skills-grid">
-        <div class="skill-row"><strong>AI &amp; LLM Engineering:</strong> Gemini API (<code>@google/genai</code>), Structured JSON Outputs (<code>responseSchema</code>), Multi-Model Routing &amp; Failover, Prompt Engineering, 2D Spatial Bounding-Box Extraction, Deterministic Output Guardrails</div>
+        <div class="skill-row"><strong>AI &amp; LLM Engineering:</strong> Gemini API (<code>@google/genai</code>), FastAPI Agent Pipelines, Structured JSON (<code>responseSchema</code>), Multi-Model Routing &amp; Failover, Eval Harnesses, Prompt-Injection Guardrails, 2D Bounding-Box Extraction</div>
         <div class="skill-row"><strong>Languages:</strong> TypeScript, JavaScript (ES6+), Java, Python, HTML5, CSS3</div>
         <div class="skill-row"><strong>Frontend &amp; Browser:</strong> React 19, Tailwind CSS v4, Framer Motion, Vite 6, KaTeX, PDF.js, HTML5 Canvas, Web Audio API</div>
         <div class="skill-row"><strong>Backend, Edge &amp; Infra:</strong> Node.js, Express, Cloudflare Workers, Cloudflare Pages &amp; Functions, Cloudflare KV, Firebase Auth &amp; Admin SDK, REST APIs, <code>pdf-lib</code>, <code>esbuild</code></div>
@@ -305,17 +305,30 @@
       <div class="entry">
         <div class="entry-header">
           <div>
-            <span class="entry-title"><a href="https://jee-mock-lab.pages.dev" target="_blank" rel="noopener">JEE MockLab — Multimodal LLM PDF-to-CBT Engine &amp; EdTech SaaS</a></span>
-            <span class="entry-stack"> | React 19, TypeScript, Node.js/Express, Gemini API, Cloudflare Workers, Razorpay</span>
+            <span class="entry-title"><a href="https://pitlane-ai-29t.pages.dev" target="_blank" rel="noopener">PitLane AI — Automotive Service Desk Triage &amp; Booking Agent</a></span>
+            <span class="entry-stack"> | Python, FastAPI, Gemini API, React, TypeScript, Cloudflare Workers, Docker</span>
           </div>
-          <span class="entry-date">jee-mock-lab.pages.dev</span>
+          <span class="entry-date">pitlane-ai-29t.pages.dev</span>
         </div>
         <ul>
-          <li><strong>Two-Layer LLM Extraction &amp; Parallel Segmentation:</strong> Built a logical page-mapping pass using Gemini with strict JSON <code>responseSchema</code> (<code>temperature: 0.1</code>) to locate Physics/Chemistry/Math boundaries, followed by 6-track parallel PDF segmentation via <code>pdf-lib</code> and single-upload PDF caching (<code>/api/upload-pdf-cache</code>).</li>
-          <li><strong>Model Routing, Circular Key Pool &amp; Reliability (<code>generateContentWithRetry</code>):</strong> Implemented a cascading model-routing loop across Gemini Flash and Flash-Lite variants paired with a circular API key pool—enforcing 180s timeout races, immediate key rotation on 429/403 errors, and immediate model failover on 503 overload responses.</li>
-          <li><strong>Deterministic Output Guardrails (<code>normalizeQuestions</code>):</strong> Built post-processing validators to enforce 4-option Section A MCQs vs. regex-extracted Section B numericals, normalize subjects, and sanitize malformed LaTeX/SI units (<code>sanitizeKatexString</code>).</li>
-          <li><strong>Cost &amp; Latency Optimization (<code>diagramCropper.ts</code>):</strong> Extracted normalized 2D bounding boxes (<code>[ymin, xmin, ymax, xmax]</code>) via LLM and offloaded cropping to a client-side <code>PDF.js</code> + HTML5 Canvas 2.0x Retina cropper with page-canvas caching (~30–50ms/diagram, 0% server CPU).</li>
-          <li><strong>Production Traction, Payments &amp; Observability:</strong> Serving <strong>24+ registered students</strong> with live <strong>Razorpay</strong> checkout (HMAC verification &amp; credit-ledger deduplication), 57 code-split official exam shifts, device fingerprinting, and a decoupled Cloudflare Workers admin telemetry console (<code>jeemocklab-admin</code>).</li>
+          <li><strong>Single-Pass Agent Architecture (Trackaroo Round 2):</strong> Separated deterministic plumbing (Indian phone/plate normalization, 14-day calendar anchoring for Hindi/Hinglish relative dates like <code>aaj</code>/<code>kal</code>/<code>parso</code>, prompt-injection scanning) from single-shot structured LLM extraction (<code>1.000</code> call/thread, <code>75s</code> deadline, safe human-escalation fallback).</li>
+          <li><strong>Measured Dev Evaluation (60 Labelled Threads, ~15% 503 Fault Injection):</strong> Achieved <strong>1.000 Intent F1</strong> (all 9 intents), <strong>0.983 Booking Accuracy</strong>, <strong>0.958 Field Accuracy</strong>, <strong>1.000/1.000</strong> Escalation Recall/Precision, <strong>1.000</strong> Prompt-Injection Detection, and <strong>0/0/0</strong> forbidden actions, duplicate tickets, or schema errors (<code>23/23</code> <code>pytest</code> passing).</li>
+          <li><strong>Idempotent Tool Execution &amp; Advisor Cockpit:</strong> Implemented exponential backoff on <code>503</code>s and <code>Idempotency-Key</code> deduplication on <code>POST /create_ticket</code>, paired with a React/TypeScript Service Advisor Cockpit (<code>/app</code>) proxied via Cloudflare Workers.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div>
+            <span class="entry-title"><a href="https://ntamocklab.online" target="_blank" rel="noopener">NTAMockLab — Multimodal LLM PDF-to-CBT Engine &amp; EdTech SaaS</a></span>
+            <span class="entry-stack"> | React 19, TypeScript, Node.js/Express, Gemini API, PDF.js, Cloudflare Workers, Razorpay</span>
+          </div>
+          <span class="entry-date">ntamocklab.online</span>
+        </div>
+        <ul>
+          <li><strong>Hybrid Client-Side Extraction &amp; Targeted Vision Recovery:</strong> Built an in-browser <code>PDF.js</code> manifest extractor with watermark filtering and multi-figure diagram union/cropping, paired with pre-flight failure flagging that dispatches only uncertain pages to single-page Vision recovery (cutting upload size and token spend).</li>
+          <li><strong>Model Routing, Guardrails &amp; BYOK Mode:</strong> Implemented cascading Gemini failover (<code>generateContentWithRetry</code>) with circular key rotation and deterministic post-processing (<code>normalizeQuestions</code>, LaTeX sanitization), plus <strong>Max Accuracy (BYOK) Mode</strong> with strict client-side key enforcement and <code>0.5</code>-credit transactional deduction/auto-refund.</li>
+          <li><strong>Production Traction &amp; UX:</strong> Serving <strong>24+ registered students</strong> with live <strong>Razorpay</strong> checkout (HMAC verification), <strong>60 code-split official shifts (2024–2026)</strong>, an authentic <strong>TCS iON Mode</strong> simulator, 3-band JEE rank calibration, and GEO/SEO schema (<code>llms.txt</code>, JSON-LD).</li>
         </ul>
       </div>
 

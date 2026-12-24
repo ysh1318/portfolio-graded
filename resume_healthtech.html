@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yash Awachar — HealthTech AI &amp; Full-Stack Engineer Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #cbd5e1;
+      --bg: #f1f5f9;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.43;
+      -webkit-font-smoothing: antialiased;
+      padding: 28px 16px 48px;
+    }
+
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 10px 16px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+    }
+
+    .toolbar-note {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .toolbar-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .btn {
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background: #0f172a;
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: #334155;
+      border-color: #cbd5e1;
+    }
+
+    .page {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 32px 42px;
+      border-radius: 6px;
+      box-shadow: 0 12px 35px rgba(15, 23, 42, 0.08);
+    }
+
+    header {
+      border-bottom: 1.5px solid var(--ink);
+      padding-bottom: 10px;
+      margin-bottom: 13px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+      margin-bottom: 3px;
+    }
+
+    .tagline {
+      font-size: 11.8px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 5px;
+    }
+
+    .contact-line {
+      font-size: 11.2px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 4px 8px;
+    }
+
+    .contact-line a {
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .sep {
+      color: #94a3b8;
+    }
+
+    .summary {
+      font-size: 11.7px;
+      color: #1e293b;
+      margin-bottom: 13px;
+      line-height: 1.45;
+    }
+
+    section {
+      margin-bottom: 13px;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 3px;
+      margin-bottom: 7px;
+    }
+
+    .entry {
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .entry-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .entry-title a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .entry-stack {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .entry-date {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .entry-sub {
+      font-size: 11.6px;
+      color: var(--muted);
+      font-style: italic;
+      margin-top: 1px;
+    }
+
+    ul {
+      margin-top: 3.5px;
+      padding-left: 16px;
+    }
+
+    li {
+      font-size: 11.55px;
+      color: #1e293b;
+      margin-bottom: 3px;
+    }
+
+    li strong {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.2px;
+      background: #f1f5f9;
+      padding: 1px 4px;
+      border-radius: 3px;
+    }
+
+    .skills-grid {
+      display: grid;
+      gap: 3.5px;
+      font-size: 11.55px;
+    }
+
+    .skill-row strong {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    @page {
+      size: A4;
+      margin: 10mm 13mm;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .toolbar {
+        display: none !important;
+      }
+      .page {
+        box-shadow: none;
+        padding: 0;
+        border-radius: 0;
+        max-width: 100%;
+      }
+      a {
+        color: var(--ink) !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span class="toolbar-note">Tailored for <strong>HealthTech Engineering / Applied AI</strong> roles. Zero buzzwords — grounded in shipped systems &amp; measured evals.</span>
+    <div class="toolbar-actions">
+      <a href="./resume_ai.html" class="btn btn-secondary">AI Resume</a>
+      <button type="button" class="btn btn-primary" onclick="window.print()">Download / Save as PDF</button>
+    </div>
+  </div>
+
+  <main class="page">
+    <header>
+      <h1>Yash Awachar</h1>
+      <div class="tagline">Applied AI &amp; Full-Stack Builder &bull; Reliable LLM Pipelines, Document/Voice Extraction, Human-in-the-Loop Workflows</div>
+      <div class="contact-line">
+        <span>Bengaluru, Karnataka, India</span>
+        <span class="sep">&bull;</span>
+        <a href="tel:+919890215963">+91 9890215963</a>
+        <span class="sep">&bull;</span>
+        <a href="mailto:yashawachar101@gmail.com">yashawachar101@gmail.com</a>
+        <span class="sep">&bull;</span>
+        <a href="https://yash1318.pages.dev" target="_blank" rel="noopener">yash1318.pages.dev</a>
+        <span class="sep">&bull;</span>
+        <a href="https://github.com/ysh1318" target="_blank" rel="noopener">github.com/ysh1318</a>
+      </div>
+    </header>
+
+    <p class="summary">
+      Builder focused on turning <strong>messy real-world inputs</strong> (multilingual Hinglish voice notes, noisy PDFs, ambiguous support threads) into <strong>validated, auditable structured records</strong> with safe human-escalation fallbacks. Shipped production apps spanning idempotent triage agents, client-side privacy-preserving AI extraction, and DPDPA-aware SaaS workflows.
+    </p>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Scaler School of Technology</span>
+          <span class="entry-date">2026 – 2030</span>
+        </div>
+        <div class="entry-sub">Undergraduate Program in Computer Science &amp; Artificial Intelligence</div>
+      </div>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Indian Institute of Technology Madras (IIT Madras)</span>
+          <span class="entry-date">2026 – 2030</span>
+        </div>
+        <div class="entry-sub">Bachelor of Science (BS) in Data Science &amp; Applications</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Relevant Engineering Systems (Proof of Work)</h2>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div>
+            <span class="entry-title"><a href="https://pitlane-ai-29t.pages.dev" target="_blank" rel="noopener">PitLane AI — Safety-First Triage, Escalation &amp; Booking Agent</a></span>
+            <span class="entry-stack"> | Python, FastAPI, Gemini API, React, TypeScript, Docker</span>
+          </div>
+          <span class="entry-date">pitlane-ai-29t.pages.dev</span>
+        </div>
+        <ul>
+          <li><strong>Fail-Safe Escalation &amp; Deterministic Guardrails:</strong> Separated deterministic plumbing (Indian phone normalization, 14-day calendar anchoring for Hindi/Hinglish relative dates like <code>aaj</code>/<code>kal</code>/<code>parso</code>, prompt-injection scanning) from single-pass structured LLM extraction. On uncertainty or API timeout (<code>75s</code> deadline), the agent abstains safely (<code>needs_human: true</code>) instead of guessing or booking a slot.</li>
+          <li><strong>Measured Reliability Under Fault Injection (60 Labelled Dev Threads, ~15% <code>503</code>s):</strong> Hit <strong>1.000 Intent F1</strong>, <strong>1.000 / 1.000</strong> Escalation Recall/Precision, <strong>0.983 Booking Accuracy</strong>, <strong>0.958 Field Accuracy</strong>, <strong>1.000</strong> Prompt-Injection Detection, and <strong>0 / 0 / 0</strong> forbidden actions, duplicate tickets, or schema errors (<code>23/23</code> <code>pytest</code> passing; <code>1.000</code> LLM call/thread).</li>
+          <li><strong>Idempotent Workflows &amp; Human-in-the-Loop UI:</strong> Enforced <code>Idempotency-Key</code> deduplication and exponential backoff on <code>503</code>s across ticket creation, paired with a plain-language React cockpit (<code>/app</code>) showing verbatim evidence quotes and 1-click handover.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div>
+            <span class="entry-title">FieldNote AI — Hinglish Voice-to-Structured-Report Assistant</span>
+            <span class="entry-stack"> | FastAPI, Groq Whisper, Llama 3.3 / Gemini Flash, React, SQLite</span>
+          </div>
+          <span class="entry-date">AI Hackathon (Dec 2026)</span>
+        </div>
+        <ul>
+          <li><strong>Multilingual Voice-to-Record Pipeline:</strong> Built an intake workflow converting short mixed Hindi + English (Hinglish) voice notes (for pharma reps, clinic/field teams, and surveyors) into clean transcripts and schema-validated JSON records (entity, summary, items, risks, next action, due date).</li>
+          <li><strong>Anti-Hallucination Confidence Flags:</strong> Surfaced explicit missing-info warnings (e.g., <em>"exact date unclear"</em>, <em>"amount not mentioned"</em>) rather than silently fabricating fields, with one-click Hinglish/English WhatsApp follow-up drafts and zero-paid-API fallback caching.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div>
+            <span class="entry-title"><a href="https://ntamocklab.online" target="_blank" rel="noopener">NTAMockLab — High-Accuracy Document Extraction &amp; Privacy-First SaaS</a></span>
+            <span class="entry-stack"> | React 19, TypeScript, Express, Gemini API, PDF.js, Firebase, Razorpay</span>
+          </div>
+          <span class="entry-date">ntamocklab.online</span>
+        </div>
+        <ul>
+          <li><strong>Hybrid Local-First Document Extraction:</strong> Replaced heavy server-side uploads with an in-browser <code>PDF.js</code> manifest extractor, repeating-watermark filtering, and targeted single-page Vision recovery only for pre-flagged uncertain pages—cutting upload payload, latency, and token spend.</li>
+          <li><strong>Privacy, Auditability &amp; DPDPA-Aware Controls:</strong> Built <strong>BYOK Mode</strong> keeping user API keys strictly in-browser (<code>localStorage</code>, zero server storage or key fallback), transactional credit-ledger deduplication with automatic refund on failure, HMAC-verified Razorpay checkout, and DPDPA 2023 / IT Act compliance pages.</li>
+          <li><strong>Production Execution:</strong> Live SaaS serving <strong>24+ registered users</strong> with <strong>60 code-split official shifts</strong>, deterministic output validation (<code>normalizeQuestions</code>, LaTeX sanitization), and decoupled admin telemetry.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div>
+            <span class="entry-title"><a href="https://yashawachar.pages.dev" target="_blank" rel="noopener">Client Web Systems &amp; Edge Delivery</a></span>
+            <span class="entry-stack"> | HTML5, Tailwind CSS, Cloudflare Pages, WhatsApp API</span>
+          </div>
+          <span class="entry-date">yashawachar.pages.dev</span>
+        </div>
+        <ul>
+          <li>Shipped mobile-first, low-bandwidth web apps for local SMBs with sub-100ms edge LCP and 1-tap WhatsApp lead funnels—prioritizing usability on mid-range Indian Android devices.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-row"><strong>AI Reliability &amp; Extraction:</strong> Gemini API (<code>@google/genai</code>), Groq (<code>whisper-large-v3-turbo</code>, <code>llama-3.3-70b</code>), Strict JSON Schemas (<code>responseSchema</code>), Eval Harnesses, Prompt-Injection Guards, Safe Abstention / Escalation, Bounding-Box Cropping</div>
+        <div class="skill-row"><strong>Backend, Data &amp; Resilience:</strong> Python, FastAPI, Node.js, Express, SQLite, Firebase Auth &amp; Firestore, Cloudflare Workers &amp; KV, Idempotent REST APIs, Exponential Backoff, Transactional Ledgers, Docker, <code>pytest</code></div>
+        <div class="skill-row"><strong>Frontend &amp; Local-First:</strong> React 19, TypeScript, Tailwind CSS v4, Vite, <code>PDF.js</code>, HTML5 Canvas, <code>MediaRecorder</code>, Web Speech API, KaTeX, Accessible Low-Bandwidth UI</div>
+        <div class="skill-row"><strong>Security, Privacy &amp; Tooling:</strong> Device Fingerprinting, HMAC Payment Verification (Razorpay), Client-Side Key Isolation (BYOK), DPDPA 2023 Compliance Flows, Git, GitHub, Wrangler CLI, Linux / WSL2</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>What I Bring to a HealthTech Team</h2>
+      <ul>
+        <li><strong>Bias for safety over demos:</strong> I treat silent hallucinations, duplicate records, and unsafe automation as P0 bugs—evidenced by deterministic escalation nets, missing-field flags, and idempotent APIs across every agent I build.</li>
+        <li><strong>Built for real Indian workflows:</strong> Firsthand focus on Hinglish inputs, noisy phone-captured documents, WhatsApp follow-ups, and reliable performance on constrained networks.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

@@ -333,7 +333,7 @@
         <div class="skill-row"><strong>Languages:</strong> TypeScript, JavaScript (ES6+), Java, Python, HTML5, CSS3</div>
         <div class="skill-row"><strong>Frontend &amp; Browser:</strong> React 19, Tailwind CSS v4, Framer Motion, Vite 6, KaTeX, HTML5 Canvas, Web Audio API, Chrome Extensions (Manifest V3 / Side Panel API)</div>
         <div class="skill-row"><strong>Backend &amp; Edge Cloud:</strong> Cloudflare Workers, Cloudflare Pages &amp; Functions, Cloudflare KV, Node.js, Express, Firebase Auth &amp; Admin SDK, REST APIs, esbuild</div>
-        <div class="skill-row"><strong>AI, LLMs &amp; Payments:</strong> LLMs (Gemini 2.5 Flash, Groq LPU API), Multimodal LLM Pipelines, Structured JSON &amp; Bounding-Box Extraction, Socratic Prompt Engineering, Razorpay (HMAC Verification)</div>
+        <div class="skill-row"><strong>AI, LLMs &amp; Payments:</strong> Gemini API (<code>@google/genai</code>), Groq LPU API, FastAPI Agent Pipelines, Structured JSON &amp; Bounding-Box Extraction, Prompt-Injection Guardrails, Eval Harnesses, Razorpay (HMAC Verification)</div>
         <div class="skill-row"><strong>Security &amp; Tooling:</strong> Device Fingerprinting, Credit-Ledger Deduplication, Real-Time Behavioral Telemetry, Git, GitHub, Wrangler CLI, Linux / WSL2, Chrome DevTools</div>
       </div>
     </section>
@@ -344,16 +344,31 @@
       <div class="entry">
         <div class="entry-header">
           <div>
-            <span class="entry-title"><a href="https://jee-mock-lab.pages.dev" target="_blank" rel="noopener">JEE MockLab — Full-Stack EdTech CBT SaaS &amp; Isolated Admin Hub</a></span>
-            <span class="entry-stack"> | React 19, TypeScript, Cloudflare Workers, Gemini 2.5 Flash, Razorpay</span>
+            <span class="entry-title"><a href="https://ntamocklab.online" target="_blank" rel="noopener">NTAMockLab — Full-Stack EdTech CBT SaaS &amp; AI PDF Parser</a></span>
+            <span class="entry-stack"> | React 19, TypeScript, Express, Cloudflare Workers, Gemini API, PDF.js, Razorpay</span>
           </div>
-          <span class="entry-date">jee-mock-lab.pages.dev</span>
+          <span class="entry-date">ntamocklab.online</span>
         </div>
         <ul>
-          <li>Built and launched a production NTA JEE Main CBT simulator serving <strong>24+ registered students</strong> with live <strong>Razorpay</strong> checkout, HMAC payment verification, credit-ledger deduplication, and statutory compliance pages (IT Act &amp; DPDPA 2023).</li>
-          <li>Engineered a multimodal <strong>LLM PDF-to-CBT parser</strong> using <strong>Gemini Vision bounding-box detection</strong> paired with a <strong>client-side HTML5 Canvas 2.0x Retina cropper</strong>, offloading diagram extraction from server CPU to the browser.</li>
-          <li>Architected a <strong>Cloudflare Pages + Workers</strong> API proxy with <strong>Firebase Auth</strong>, device fingerprinting, IndexedDB/localStorage exam state auto-save, and a decoupled standalone admin telemetry console (<code>jeemocklab-admin</code>) with encrypted secret management.</li>
-          <li>Code-split <strong>57 official exam shifts (2024–2026)</strong> featuring KaTeX math rendering, Section B integer keypads, 5-state NTA question palettes, <code>jsPDF</code>/<code>pdf-lib</code> utilities, and percentile analytics.</li>
+          <li>Built and launched an NTA-authentic JEE Main CBT simulator serving <strong>24+ registered students</strong> with live <strong>Razorpay</strong> checkout, HMAC payment verification, credit-ledger deduplication, and statutory compliance pages (IT Act &amp; DPDPA 2023).</li>
+          <li>Engineered a <strong>client-side PDF.js manifest extractor &amp; hybrid AI parser</strong> with watermark filtering, multi-figure diagram cropping, pre-flight failure flagging, and single-page Vision recovery—slashing upload overhead and server CPU.</li>
+          <li>Shipped <strong>Max Accuracy (BYOK) Mode</strong> enforcing strict client-side API keys (<code>localStorage</code>, zero server fallback) with <code>0.5</code>-credit transactional deduction/auto-refund, plus an authentic <strong>TCS iON Mode</strong> (disabled wheel scroll, 5-shape NTA palette).</li>
+          <li>Code-split <strong>60 official exam shifts (2024–2026)</strong> featuring KaTeX math rendering, Section B integer keypads, unified 3-band percentile/rank calibration, and GEO/SEO schema (<code>llms.txt</code>, JSON-LD).</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div>
+            <span class="entry-title"><a href="https://pitlane-ai-29t.pages.dev" target="_blank" rel="noopener">PitLane AI — Automotive Service Desk Triage &amp; Booking Agent</a></span>
+            <span class="entry-stack"> | Python, FastAPI, Gemini API, React, TypeScript, Cloudflare Workers, Docker</span>
+          </div>
+          <span class="entry-date">pitlane-ai-29t.pages.dev</span>
+        </div>
+        <ul>
+          <li>Built for the <strong>Trackaroo AI Engineer Intern (Round 2)</strong> assessment: a single-pass LLM triage &amp; booking agent with deterministic guards for Indian phones/plates, Hindi/Hinglish relative dates, prompt-injection scanning, and idempotent tickets (<code>Idempotency-Key</code>).</li>
+          <li>Measured on <strong>60 labelled dev threads</strong> under 1–3s latency &amp; ~15% <code>503</code> fault injection: <strong>1.000 Intent F1</strong>, <strong>0.983 Booking Accuracy</strong>, <strong>0.958 Field Accuracy</strong>, <strong>1.000</strong> escalation/injection detection, <strong>0</strong> forbidden actions/duplicates/schema errors, and <strong>23/23</strong> <code>pytest</code> passing.</li>
+          <li>Deployed a React/TypeScript Service Advisor Cockpit (<code>/app</code>) translating agent outputs into plain-language actions, verbatim evidence, and 1-click handover via a Cloudflare Worker proxy.</li>
         </ul>
       </div>
 
